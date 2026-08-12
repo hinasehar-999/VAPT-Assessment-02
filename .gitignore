@@ -1,0 +1,16 @@
+# OS / editor files
+.DS_Store
+*.swp
+*.swo
+*~
+
+# Secrets and credentials
+.env
+.env.*
+*.pem
+*.key
+*.crt
+
+# Temporary files
+tmp/
+temp/
