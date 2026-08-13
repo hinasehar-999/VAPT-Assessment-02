@@ -226,7 +226,6 @@ VAPT-Assessment-02/
 │   │   └── F-03-verbose-error-stacktrace.png
 │   └── F-04/
 │       └── F-04-broken-object-level-authorization.png
-├── screenshots/
 └── report/
 ## Key Takeaways
 
